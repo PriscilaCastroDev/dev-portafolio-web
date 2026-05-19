@@ -1,0 +1,20 @@
+# Portfolio - Priscila Castro
+
+Portafolio personal desarrollado con React + Vite.
+
+## 🚀 Stack
+
+- React
+- Vite
+- TailwindCSS
+
+## 🛠️ Desarrollo local
+
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
+
+## 🌐 Demo
+
+[En construcción - próximamente desplegado en Vercel]
